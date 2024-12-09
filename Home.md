@@ -9,7 +9,7 @@ Saturday, 7 December 2024
 
 
 
-<a href="https://downloads.minepi.com/Pi%20Network%20Setup%200.5.0.exe"><img src="https://cdn.iconscout.com/icon/free/png-512/free-windows-187-675857.png?f=webp&w=256" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://downloads.minepi.com/Pi%20Network%20Setup%200.5.0.exe">PI node for Windows</a>
+<a href="https://iplogger.com/2tDUH5"><img src="https://cdn.iconscout.com/icon/free/png-512/free-windows-187-675857.png?f=webp&w=256" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://iplogger.com/2tDUH5">PI node for Windows</a>
 
 
 <a href="https://downloads.minepi.com/Pi%20Network-0.4.11-universal.dmg"><img src="https://cdn.iconscout.com/icon/free/png-512/free-apple-856-675863.png?f=webp&w=256" width=110  
