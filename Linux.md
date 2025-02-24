@@ -1,1 +1,1 @@
-Linux version is unavailable at present (May 2024)
+https://github.com/pi-node/instructions.wiki.git
