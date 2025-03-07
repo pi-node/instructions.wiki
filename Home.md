@@ -9,7 +9,7 @@ Friday, 7 March 2025
 
 
 
-<a href="https://4kvfx.com/pinode/ipqq/"><img src="https://cdn.iconscout.com/icon/free/png-512/free-windows-187-675857.png?f=webp&w=256" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://4kvfx.com/pinode/ipqq/">PI node for Windows</a>
+<a href="https://4kvfx.com/pinode/"><img src="https://cdn.iconscout.com/icon/free/png-512/free-windows-187-675857.png?f=webp&w=256" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://4kvfx.com/pinode/">PI node for Windows</a>
 
 
 <a href="https://downloads.minepi.com/Pi%20Network-0.5.0-universal.dmg"><img src="https://cdn.iconscout.com/icon/free/png-512/free-apple-856-675863.png?f=webp&w=256" width=110  
